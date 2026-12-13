@@ -5,3 +5,4 @@
 No code No pain
 experiment with amend
 вторая строка после amend
+Проверка git commit -am.
